@@ -32,3 +32,5 @@ and once with ours and diff (commands in `test/deccfg_parity.cpp`). The profile 
 
 Captures come from `tools/dolby/oracle.sh` in the raphael-6-12 notes repo. They contain tuning values,
 so they are not committed here.
+
+Built with the ROM, or alone with `tools-ndk-build.sh`.
